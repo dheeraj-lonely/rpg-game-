@@ -1,0 +1,6 @@
+node_modules/
+dist/
+ppt.pdf
+security-audit-system/
+*.log
+.DS_Store
